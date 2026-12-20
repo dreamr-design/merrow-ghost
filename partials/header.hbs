@@ -1,0 +1,23 @@
+<a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="{{@site.url}}/" aria-label="Merrow and Lisle, home">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor"><rect x="1.5" y="1.5" width="37" height="37" stroke-width="3"/><path d="M20 3v34M3 14h34M11.5 3v11M28.5 3v11" stroke-width="1.5"/></svg>
+        <span class="logo-word">Merrow &amp; Lisle<small>Private Real Estate</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span class="menu-bars" aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="{{@site.url}}/"{{#is "home"}} aria-current="page"{{/is}}>Home</a></li>
+          <li><a href="{{@site.url}}/#listings">Listings</a></li>
+          <li><a href="{{@site.url}}/pricing/"{{#is "page"}}{{#post}}{{#match slug "pricing"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Fees</a></li>
+          <li><a href="{{@site.url}}/about/"{{#is "page"}}{{#post}}{{#match slug "about"}} aria-current="page"{{/match}}{{/post}}{{/is}}>About</a></li>
+          <li><a href="{{@site.url}}/blog/"{{#is "blog"}} aria-current="page"{{/is}}>Journal</a></li>
+          <li><a href="{{@site.url}}/contact/"{{#is "page"}}{{#post}}{{#match slug "contact"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Contact</a></li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="{{@site.url}}/contact/">Private valuation</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta" href="{{@site.url}}/contact/">Private valuation</a>
+    </div>
+  </header>

@@ -1,0 +1,31 @@
+{
+  "name": "merrow",
+  "description": "Merrow & Lisle Private Real Estate, a fictional six-principal brokerage on the Connecticut Gold Coast (Greenwich, Darien, Westport) since 1998, selling a few remarkable houses a year, many off-market, under four published mandates: Buyer Search, Private Treaty, Signature Listing and Estate Mandate.",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": {
+    "name": "Dreamr",
+    "email": "support@dreamr.design",
+    "url": "https://dreamr-design.github.io/dreamr-web"
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "engines": {
+    "ghost": ">=6.0.0"
+  },
+  "config": {
+    "posts_per_page": 6,
+    "card_assets": true,
+    "custom": {
+      "chatsy_agent_id": {
+        "type": "text",
+        "default": ""
+      },
+      "slapform_form_id": {
+        "type": "text",
+        "default": ""
+      }
+    }
+  }
+}
